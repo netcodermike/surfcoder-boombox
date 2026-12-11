@@ -7,7 +7,7 @@ A virtual boombox for local audio queues and user-supplied radio streams, with s
 ## What it does
 
 - Local audio queue and custom stream URLs
-- Native seek controls, volume, shuffle
+- Native seek controls, volume, non-repeating shuffle, and direct queue selection and removal
 - Local-file frequency visualizer
 
 ## Requirements
@@ -39,3 +39,5 @@ No analytics or accounts are built in. Local file tools process only the paths y
 ## Development
 
 Run the validation commands above before submitting changes. GitHub Actions runs these checks on pushes and pull requests. See the workflow for the reproducible toolchain. A successful workflow verifies the tested paths; manual audio-device behavior is documented separately.
+
+Adding tracks leaves the selected track and playhead in place. Choose a track from the queue, step backward or forward, or remove the selected entry. The frequency spectrum reads local playback and updates while it plays.
